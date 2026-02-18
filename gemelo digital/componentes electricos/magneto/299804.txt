@@ -1,0 +1,13 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-25022025-049919";"";
+"REFERENCE";"5SJ4214-7HG42";"";
+"rs_stock_number";"299804";"";
+"TraceParts.PartTitle";"10kA, 2-polig, C, 0.3A nach UL 489-480Y/";"";
+"url";"https://uk.rs-online.com/web/p/mcbs/0299804//?cm_mmc=aff-_-uk-_-traceparts-_-299804";"";
+"SUPPLIER_NAME";"RS Components";"";
+"SUPPLIER";"Siemens";"";
+"DESIGN";"10kA, 2-polig, C, 0.3A nach UL 489-480Y/";"";
+"TraceParts.InstanceId";"90-25022025-0499192N3XX9WWY2MK673V115V3T3RA";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.1";"";

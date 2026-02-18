@@ -1,0 +1,9 @@
+La carpeta está separada en diferentes secciones, creadas estratégicamente para que a la hora de programar la página web sea todo más fácil de localizar
+
+Acceso a la página web del proyecto:
+
+Para visualizar la página web desarrollada en el proyecto, se debe acceder a la carpeta “pagina web proyecto” incluida dentro del directorio principal, dentro de dicha carpeta se encuentra el archivo "index.html"
+
+para abrir la página web, simplemente es necesario hacer doble clic sobre el archivo index.html, lo que abrirá automáticamente la página en el navegador predeterminado
+
+Desde este archivo se puede acceder a las distintas secciones y funcionalidades desarrolladas

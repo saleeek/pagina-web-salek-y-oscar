@@ -1,0 +1,11 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-11072019-100252";"";
+"REFERENCE";"RXZE2M114";"";
+"SUPPLIER_PART_NUMBER";"2056441";"";
+"TraceParts.PartTitle";"Relay Socket, RXM Series, DIN Rail, Screw, 14 Pins";"";
+"TraceParts.InstanceId";"90-11072019-100252DQ34LVA4T48M7EJWTDX84UKJA";"";
+"SUPPLIER";"SCHNEIDER ELECTRIC";"";
+"DESIGN";"Relay Socket, RXM Series, DIN Rail, Screw, 14 Pins";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.1";"";

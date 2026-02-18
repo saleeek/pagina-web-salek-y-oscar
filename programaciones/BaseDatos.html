@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Base de Datos</title>
+    <link rel="stylesheet" href="../pagina web proyecto/diseño.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>Programación Base de Datos</h1>
+    <h2>Archivos disponibles (pdf)</h2>
+
+    <input type="text" id="buscador" placeholder="Buscar archivo..." onkeyup="filtrar()">
+    <ul class="lista">
+        <li><a href="programacion_base_datos/config.php.pdf" target="_blank">código de configuración básica (.php)</a></li>
+        <li><a href="programacion_base_datos/editar.php.pdf" target="_blank">código para la opción de editar datos (.php)</a></li>
+        <li><a href="programacion_base_datos/eliminar.php.pdf" target="_blank">código para la opción de eliminar filas (.php)</a></li>
+        <li><a href="programacion_base_datos/index.php.pdf" target="_blank">código para visualizar índice (desplegable) (.php)</a></li>
+        <li><a href="programacion_base_datos/insertar.php.pdf" target="_blank">código para la opción de añadir filas (.php)</a></li>
+        <li><a href="programacion_base_datos/style.css.pdf" target="_blank">código para el diseño de pagina (.css)</a></li>
+        <li><a href="programacion_base_datos/tabla.php.pdf" target="_blank">código de las tablas (.php)</a></li>
+    </ul>
+
+    <div class="menu volver">
+        <a href="../pagina web proyecto/programaciones.html">Volver</a>
+    </div>
+</div>
+
+<script>
+function filtrar() {
+    const texto = document.getElementById("buscador").value.toLowerCase();
+    const items = document.querySelectorAll(".lista li");
+
+    items.forEach(item => {
+        const nombre = item.textContent.toLowerCase();
+        item.style.display = nombre.includes(texto) ? "" : "none";
+    });
+}
+</script>
+
+</body>
+</html>

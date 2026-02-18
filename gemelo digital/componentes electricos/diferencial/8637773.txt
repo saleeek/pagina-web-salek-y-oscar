@@ -1,0 +1,13 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-28022024-075762";"";
+"REFERENCE";"411555";"";
+"rs_stock_number";"8637773";"";
+"TraceParts.PartTitle";"40 A A type 30 mA";"";
+"url";"https://uk.rs-online.com/web/p/rccbs/8637773//?cm_mmc=aff-_-uk-_-traceparts-_-8637773";"";
+"SUPPLIER_NAME";"RS Components";"";
+"SUPPLIER";"Legrand";"";
+"DESIGN";"40 A A type 30 mA";"";
+"TraceParts.InstanceId";"90-28022024-0757622N3XX9WWY2MK673V115V3T3RA";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.0";"";

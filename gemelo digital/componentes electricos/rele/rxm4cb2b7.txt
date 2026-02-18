@@ -1,0 +1,10 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-31052024-064862";"";
+"REFERENCE";"RXM4CB2B7";"";
+"TraceParts.PartTitle";"MINIATURE RELAY 4 C/O 24 V AC LED";"";
+"TraceParts.InstanceId";"90-31052024-0648622N3XX9WWY2MK673V115V3T3RA";"";
+"SUPPLIER";"Schneider Electric";"";
+"DESIGN";"MINIATURE RELAY 4 C/O 24 V AC LED";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.2";"";

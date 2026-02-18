@@ -1,0 +1,13 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-21122023-058265";"";
+"REFERENCE";"3044173";"";
+"rs_stock_number";"6246965";"";
+"TraceParts.PartTitle";"10mm screw terminal - ground, grn/yel";"";
+"url";"https://uk.rs-online.com/web/p/products/6246965//?cm_mmc=aff-_-uk-_-traceparts-_-6246965'";"";
+"SUPPLIER_NAME";"RS Components";"";
+"SUPPLIER";"Phoenix Contact";"";
+"DESIGN";"10mm screw terminal - ground, grn/yel";"";
+"TraceParts.InstanceId";"90-21122023-0582652N3XX9WWY2MK673V115V3T3RA";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.3";"";

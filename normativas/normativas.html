@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Base de Datos</title>
+    <link rel="stylesheet" href="../pagina web proyecto/diseño.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>Normativas</h1>
+    <h2>Archivos disponibles (pdf)</h2>
+
+    <input type="text" id="buscador" placeholder="Buscar archivo..." onkeyup="filtrar()">
+    <ul class="lista">
+        <ul class="lista">
+    <li><a href="../normativas/Extracto normativa UNE-EN 60204-1.pdf" target="_blank">Normativa UNE-EN 60204-1</a></li>
+    <li><a href="../normativas/Normativa Directiva de Baja Tensión (2014-35-UE).pdf" target="_blank">Normativa Directiva de Baja Tensión (2014-35-UE)</a></li>
+    <li><a href="../normativas/Normativa Directiva de Compatibilidad Electromagnética (EMC - 2014-30-UE).pdf" target="_blank">Normativa Directiva de Compatibilidad Electromagnética (EMC - 2014-30-UE)</a></li>
+    <li><a href="../normativas/Normativa Directiva RAEE.pdf" target="_blank">Normativa Directiva RAEE</a></li>
+    <li><a href="../normativas/Normativa Directiva RoHS (2011-65-UE).pdf" target="_blank">Normativa Directiva RoHS (2011-65-UE)</a></li>
+    <li><a href="../normativas/Normativa ISO 12100.pdf" target="_blank">Normativa ISO 12100</a></li>
+    <li><a href="../normativas/Normativa RD 1215-1997.pdf" target="_blank">Normativa RD 1215-1997</a></li>
+    <li><a href="../normativas/Normativa seguridad de maquinas.pdf" target="_blank">Normativa seguridad de maquinas</a></li>
+    <li><a href="../normativas/Normativa Señalización.pdf" target="_blank">Normativa Señalización</a></li>
+    <li><a href="../normativas/Normativa UNE-EN ISO 13850.pdf" target="_blank">Normativa UNE-EN ISO 13850</a></li>
+</ul>
+
+    </ul>
+
+    <div class="menu volver">
+        <a href="../pagina web proyecto/documentacion.html">Volver</a>
+    </div>
+</div>
+
+<script>
+function filtrar() {
+    const texto = document.getElementById("buscador").value.toLowerCase();
+    const items = document.querySelectorAll(".lista li");
+
+    items.forEach(item => {
+        const nombre = item.textContent.toLowerCase();
+        item.style.display = nombre.includes(texto) ? "" : "none";
+    });
+}
+</script>
+
+</body>
+</html

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Base de Datos</title>
+    <link rel="stylesheet" href="../pagina web proyecto/diseño.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>Fichas técnicas</h1>
+    <h2>Archivos disponibles (pdf)</h2>
+
+    <input type="text" id="buscador" placeholder="Buscar archivo..." onkeyup="filtrar()">
+    <ul class="lista">
+        <ul class="lista">
+    <li><a href="../fichas tecnicas/Ficha tecnica_actudor giratorio.pdf" target="_blank">Ficha técnica actuador giratorio</a></li>
+    <li><a href="../fichas tecnicas/Ficha tecnica_cilindro de carrera corta.pdf" target="_blank">Ficha técnica cilindro de carrera corta</a></li>
+    <li><a href="../fichas tecnicas/Ficha tecnica_desviador.pdf" target="_blank">Ficha técnica desviador</a></li>
+    <li><a href="../fichas tecnicas/Ficha tecnica_SENSOR INDUCTIVO BERNSTEIN.pdf" target="_blank">Ficha técnica sensor inductivo bernstein</a></li>
+    <li><a href="../fichas tecnicas/Ficha tecnica_umi.pdf" target="_blank">Ficha técnica actuador umi</a></li>
+    <li><a href="../fichas tecnicas/Ficha técnica sensor de barrera.pdf" target="_blank">Ficha técnica sensor de barrera</a></li>
+    <li><a href="../fichas tecnicas/Ficha técnica_motor nidec.pdf" target="_blank">Ficha técnica motor nidec</a></li>
+    <li><a href="../fichas tecnicas/Ficha técnica_Sensor de proximidad SIEN.pdf" target="_blank">Ficha técnica sensor de proximidad sien</a></li>
+    <li><a href="../fichas tecnicas/Ficha técnica_sensor omron.pdf" target="_blank">Ficha técnica actuador sensor omron</a></li>
+    <li><a href="../fichas tecnicas/FICHA TÉCNICA_VALVULA 5-2 MONOESTABLE.pdf" target="_blank">Ficha técnica valcula 5-2 monoestable</a></li>
+    <li><a href="../fichas tecnicas/Ficha técnica_valvula biestable.pdf" target="_blank">Ficha técnica actuador valvula biestable</a></li>
+</ul>
+
+    </ul>
+
+    <div class="menu volver">
+        <a href="../pagina web proyecto/documentacion.html">Volver</a>
+    </div>
+</div>
+
+<script>
+function filtrar() {
+    const texto = document.getElementById("buscador").value.toLowerCase();
+    const items = document.querySelectorAll(".lista li");
+
+    items.forEach(item => {
+        const nombre = item.textContent.toLowerCase();
+        item.style.display = nombre.includes(texto) ? "" : "none";
+    });
+}
+</script>
+
+</body>
+</html

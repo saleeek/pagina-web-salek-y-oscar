@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Electrónica</title>
+    <link rel="stylesheet" href="../pagina web proyecto/diseño.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>Programación Eléctrica</h1>
+    <h2>Archivos disponibles en EcoStruxure Machine Expert basic (pdf)</h2>
+
+    <input type="text" id="buscador" placeholder="Buscar archivo..." onkeyup="filtrar()">
+    <ul class="lista">
+        <li><a href="programacion_electrica/Programacion_Oscar_y_Salek.pdf" target="_blank">Archivo EcoStruxure Expert Basic para configurar funcionamiento eléctrico</a></li>
+    </ul>
+
+    <div class="menu volver">
+        <a href="../pagina web proyecto/programaciones.html">Volver</a>
+    </div>
+</div>
+
+<script>
+function filtrar() {
+    const texto = document.getElementById("buscador").value.toLowerCase();
+    const items = document.querySelectorAll(".lista li");
+
+    items.forEach(item => {
+        const nombre = item.textContent.toLowerCase();
+        item.style.display = nombre.includes(texto) ? "" : "none";
+    });
+}
+</script>
+
+</body>
+</html>

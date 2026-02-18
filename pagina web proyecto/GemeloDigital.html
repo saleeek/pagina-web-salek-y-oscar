@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Base de Datos</title>
+    <link rel="stylesheet" href="../pagina web proyecto/diseño.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>Gemelo Digital</h1>
+    <h2>Archivos disponibles (ipt)</h2>
+
+    <input type="text" id="buscador" placeholder="Buscar archivo..." onkeyup="filtrar()">
+    <ul class="lista">
+        <li><a href="#" target="_blank">Cinta circular</a></li>
+    </ul>
+
+    <div class="menu volver">
+        <a href="../index.html">Volver</a>
+    </div>
+</div>
+
+<script>
+function filtrar() {
+    const texto = document.getElementById("buscador").value.toLowerCase();
+    const items = document.querySelectorAll(".lista li");
+
+    items.forEach(item => {
+        const nombre = item.textContent.toLowerCase();
+        item.style.display = nombre.includes(texto) ? "" : "none";
+    });
+}
+</script>
+
+</body>
+</html

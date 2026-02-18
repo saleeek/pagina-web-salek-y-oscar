@@ -1,0 +1,13 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-20072021-044157";"";
+"REFERENCE";"ABLM1A24025";"";
+"TraceParts.PartTitle";"Modular 60W";"";
+"TraceParts.InstanceId";"90-20072021-044157E26CT0SGO3S7KGT0UREKXNE9E";"";
+"DESIGN";"Modular 60W";"";
+"TraceParts.PartStatus";"Published";"";
+"TraceParts.PartStatusId";"";"";
+"SUPPLIER";"Schneider Electric";"";
+"TraceParts.PartVersion";"1.0.0";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.ClassPath";"SCHNEIDER_ELECTRIC:90-20072021-044157";"";

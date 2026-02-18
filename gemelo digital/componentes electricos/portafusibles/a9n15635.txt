@@ -1,0 +1,13 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"10-18042012-074748";"";
+"REFERENCE";"A9N15635";"";
+"TraceParts.PartTitle";"Acti9 STI 1P 20 A fuse holder";"";
+"TraceParts.InstanceId";"10-18042012-074748BIT39ER1GQXZJAAF5L56EYW90";"";
+"DESIGN";"Acti9 STI 1P 20 A fuse holder, A9N15635";"";
+"TraceParts.PartStatus";"Published";"";
+"TraceParts.PartStatusId";"";"";
+"SUPPLIER";"Schneider Electric";"";
+"TraceParts.PartVersion";"1.0.8";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.ClassPath";"SCHNEIDER_ELECTRIC_DISTRI:10-18042012-074748";"";
